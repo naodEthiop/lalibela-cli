@@ -18,3 +18,15 @@
 *.zip
 *.tar.gz    
 winget-pkgs/
+
+# Go build cache (never commit)
+.gocache/
+
+# Build output
+/dist/
+/lalibela
+/lalibela-cli
+
+# Editor folders
+.idea/
+.vscode/
